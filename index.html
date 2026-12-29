@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Geriatría OS | Software para Hogares Geriátricos y Centros Día en Colombia</title>
-  <meta name="description" content="Ecosistema digital todo-en-uno para hogares geriátricos en Colombia: Kardex clínico con horarios automáticos, evidencias con fotos y videos para familias (Vínculo Familiar), marketplace de insumos y directorio oficial." />
-  <meta name="keywords" content="software geriatrico colombia, sistema hogares geriatricos, kardex enfermeria geriatrico, portal familias hogar geriatrico, administracion centro dia colombia" />
+  <title>Geriatría OS | Software Integral para Hogares Geriátricos en Colombia</title>
+  <meta name="description" content="Administra tu hogar geriátrico en Colombia: Kardex automático, Médico, Nutrición y Cocina, Aseo, Bóveda de Contratos, Vínculo Familiar (fotos y videos), VitalMarket y Directorio Oficial. Planes desde $69.900/mes o Arma tu Plan." />
+  <meta name="keywords" content="software geriatrico colombia, sistema hogares geriatricos, kardex enfermeria, vinculo familiar hogar geriatrico, planes software geriatrico, directorio hogares colombia" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#09090B" />
+  <meta name="theme-color" content="#0F3D3E" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_CO" />
-  <meta property="og:title" content="Geriatría OS — Ecosistema digital para hogares geriátricos" />
-  <meta property="og:description" content="Kardex automático, evidencias con foto y video para familias, control de stock y gestión completa en la nube." />
+  <meta property="og:title" content="Geriatría OS — El ecosistema completo para hogares geriátricos" />
+  <meta property="og:description" content="4 apps conectadas, 36 vistas con tutorial interactivo, planes desde $69.900/mes y constructor A la Medida." />
   <meta property="og:url" content="https://yeiker2008.github.io/geriatria-web/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,107 +25,156 @@
     "applicationCategory": "HealthApplication",
     "operatingSystem": "Web",
     "inLanguage": "es-CO",
-    "description": "Plataforma integral para la administración clínica y operativa de hogares geriátricos en Colombia, con Kardex automático, portal Vínculo Familiar, VitalMarket y Directorio Oficial."
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "COP",
+      "lowPrice": "69900",
+      "highPrice": "259900"
+    }
   }
   </script>
   <style>
-    :root { --bg:#FFF; --bg-soft:#F8FAFC; --ink:#09090B; --ink-2:#3F3F46; --muted:#71717A; --line:#E4E4E7; --accent:#0D9488; --radius:14px; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; color:var(--ink); background:var(--bg); -webkit-font-smoothing:antialiased; }
-    .mono { font-family:'JetBrains Mono',monospace; }
-    .container { width:min(1120px,92%); margin:0 auto; }
-    .progress-bar { position:fixed; top:0; left:0; height:2px; width:0%; background:linear-gradient(90deg,#09090B,#0D9488); z-index:120; }
-    .nav { position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.85); backdrop-filter:blur(12px); border-bottom:1px solid rgba(228,228,231,0.75); }
-    .nav-inner { display:flex; align-items:center; justify-content:space-between; padding:13px 0; gap:14px; }
-    .brand { font-weight:800; letter-spacing:-0.03em; color:var(--ink); text-decoration:none; font-size:1.08rem; }
-    .nav-links { display:flex; gap:20px; }
-    .nav-links a { color:var(--ink-2); text-decoration:none; font-size:0.9rem; font-weight:500; }
-    .nav-links a:hover { color:var(--ink); }
-    .btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:10px 18px; border-radius:9px; font-size:0.9rem; font-weight:600; text-decoration:none; cursor:pointer; border:1px solid var(--line); background:#FFF; color:var(--ink); transition:all 0.16s ease; }
-    .btn:hover { background:#F4F4F5; border-color:#A1A1AA; }
-    .btn-primary { background:var(--ink); color:#FFF; border-color:var(--ink); }
-    .btn-primary:hover { background:#27272A; border-color:#27272A; }
-    .btn-dark-ghost { background:rgba(255,255,255,0.08); color:#FFF; border-color:rgba(255,255,255,0.2); }
-    .btn-dark-ghost:hover { background:rgba(255,255,255,0.16); }
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --forest: #0F3D3E;
+      --forest-2: #145355;
+      --teal: #0D9488;
+      --gold: #C59D5F;
+      --ink: #132222;
+      --ink-2: #425454;
+      --muted: #647474;
+      --line: #E6E3DC;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: 'Inter', -apple-system, sans-serif; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+    .serif { font-family: 'Playfair Display', Georgia, serif; }
+    .container { width: min(1140px, 92%); margin: 0 auto; }
+    .progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg, var(--forest), var(--teal), var(--gold)); z-index: 120; }
 
+    /* Navbar */
+    .nav { position: sticky; top: 0; z-index: 100; background: rgba(250,249,246,0.88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 9px; font-weight: 800; color: var(--forest); text-decoration: none; font-size: 1.08rem; }
+    .brand-mark { width: 32px; height: 32px; border-radius: 9px; background: var(--forest); color: #FFF; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; }
+    .nav-links { display: flex; gap: 18px; }
+    .nav-links a { color: var(--ink-2); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--forest); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 18px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid var(--line); background: #FFF; color: var(--forest); transition: all 0.16s ease; }
+    .btn:hover { background: #F1EFE9; border-color: var(--forest); }
+    .btn-primary { background: var(--forest); color: #FFF; border-color: var(--forest); }
+    .btn-primary:hover { background: var(--forest-2); border-color: var(--forest-2); }
+    .btn-gold { background: var(--gold); color: #FFF; border-color: var(--gold); }
+    .btn-gold:hover { opacity: 0.92; }
+
+    /* Hero calido y elegante */
     .hero {
       background:
-        radial-gradient(640px 320px at 85% 10%, rgba(13,148,136,0.26), transparent 65%),
-        radial-gradient(600px 300px at 12% 85%, rgba(59,130,246,0.18), transparent 65%),
-        #09090B;
-      color:#FFF; padding:66px 0 64px;
+        radial-gradient(620px 320px at 88% 12%, rgba(197,157,95,0.22), transparent 65%),
+        radial-gradient(600px 320px at 10% 90%, rgba(13,148,136,0.26), transparent 65%),
+        var(--forest);
+      color: #FFF; padding: 68px 0 72px;
     }
-    .hero-grid { display:grid; grid-template-columns:1.15fr 0.85fr; gap:36px; align-items:center; }
-    .pill { display:inline-flex; align-items:center; gap:7px; font-size:12px; font-weight:500; padding:5px 12px; border-radius:999px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); color:#E4E4E7; }
-    .dot-ok { width:7px; height:7px; border-radius:50%; background:#14B8A6; display:inline-block; }
-    .hero h1 { font-size:clamp(2.1rem,4.3vw,3.3rem); line-height:1.08; letter-spacing:-0.04em; margin:16px 0; }
-    .hero p.lead { color:#A1A1AA; font-size:1.05rem; line-height:1.6; margin:0 0 24px; max-width:560px; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:10px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 38px; align-items: center; }
+    .pill { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 500; padding: 5px 13px; border-radius: 999px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.2); color: #E2F1F1; }
+    .hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2.15rem, 4.3vw, 3.4rem); line-height: 1.1; margin: 16px 0; font-weight: 700; }
+    .hero p.lead { color: #CBE0E0; font-size: 1.05rem; line-height: 1.6; margin: 0 0 26px; max-width: 560px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
-    .mockup { background:#111114; border:1px solid rgba(255,255,255,0.12); border-radius:16px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
-    .mockup-top { background:#18181B; padding:12px 16px; display:flex; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.08); font-size:12px; color:#D4D4D8; }
-    .mockup-body { padding:18px; }
-    .mock-item { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:11px 12px; margin-bottom:8px; }
-    .mock-tag { display:inline-block; background:#14B8A6; color:#042F2E; font-size:10px; font-weight:700; padding:2px 7px; border-radius:999px; margin-right:6px; }
-    .mock-item p { margin:4px 0 0; font-size:12px; color:#A1A1AA; line-height:1.4; }
+    .hero-card {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px); border-radius: 20px; padding: 22px;
+      box-shadow: 0 22px 54px rgba(0,0,0,0.3);
+    }
+    .hc-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+    .hc-tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--gold); color: #1B150B; margin-bottom: 5px; }
+    .hc-item p { margin: 3px 0 0; font-size: 12.5px; color: #DCEAEA; line-height: 1.45; }
 
-    section { padding:64px 0; }
-    .soft { background:var(--bg-soft); background-image:radial-gradient(#E2E8F0 1px,transparent 1px); background-size:24px 24px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-    .dark-band { background:#09090B; color:#FFF; }
-    .dark-band .sec-sub { color:#A1A1AA; }
-    .sec-head { text-align:center; max-width:680px; margin:0 auto 34px; }
-    .sec-kicker { font-size:11.5px; font-weight:600; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; }
-    .sec-title { font-size:clamp(1.65rem,3vw,2.25rem); font-weight:800; letter-spacing:-0.03em; margin:8px 0 10px; line-height:1.15; }
-    .sec-sub { color:var(--muted); font-size:0.97rem; line-height:1.6; margin:0; }
+    /* Stats */
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: -32px; position: relative; z-index: 5; }
+    .stat { background: #FFF; border: 1px solid var(--line); border-radius: 14px; padding: 18px 14px; text-align: center; box-shadow: 0 8px 24px rgba(15,61,62,0.06); }
+    .stat strong { display: block; font-size: 1.55rem; color: var(--forest); font-weight: 800; }
+    .stat span { font-size: 12px; color: var(--muted); }
 
-    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:-28px; position:relative; z-index:5; }
-    .stat { background:#FFF; border:1px solid var(--line); border-radius:12px; padding:18px 14px; text-align:center; box-shadow:0 6px 20px rgba(0,0,0,0.05); }
-    .stat strong { display:block; font-size:1.5rem; font-weight:800; letter-spacing:-0.03em; }
-    .stat span { font-size:12px; color:var(--muted); }
+    section { padding: 66px 0; }
+    .white-sec { background: #FFFFFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec-head { text-align: center; max-width: 700px; margin: 0 auto 36px; }
+    .kicker { font-size: 11.5px; font-weight: 700; color: var(--teal); text-transform: uppercase; letter-spacing: 0.09em; }
+    .sec-title { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.75rem, 3.1vw, 2.45rem); color: var(--forest); margin: 8px 0 10px; line-height: 1.15; }
+    .sec-sub { color: var(--muted); font-size: 0.98rem; line-height: 1.6; margin: 0; }
 
-    .grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
-    .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
-    .card { background:#FFF; border:1px solid var(--line); border-radius:var(--radius); padding:22px; transition:all 0.18s ease; display:flex; flex-direction:column; }
-    .card:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(0,0,0,0.05); border-color:#CBD5E1; }
-    .card h3 { margin:10px 0 6px; font-size:1.05rem; }
-    .card p { margin:0; color:var(--ink-2); font-size:0.9rem; line-height:1.55; flex:1; }
-    .ico-box { width:36px; height:36px; border-radius:9px; background:#F4F4F5; border:1px solid var(--line); display:inline-flex; align-items:center; justify-content:center; font-size:12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 
-    .switch-bar { display:inline-flex; background:#F4F4F5; border:1px solid var(--line); padding:4px; border-radius:10px; gap:4px; margin-bottom:20px; }
-    .sw-btn { border:none; background:transparent; padding:8px 16px; border-radius:7px; font-weight:600; font-size:0.86rem; cursor:pointer; color:var(--muted); }
-    .sw-btn.active { background:#FFF; color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+    .card {
+      background: #FFF; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; transition: all 0.2s ease; display: flex; flex-direction: column;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15,61,62,0.07); border-color: #C9C3B6; }
+    .card h3 { margin: 10px 0 6px; font-size: 1.05rem; color: var(--forest); }
+    .card p { margin: 0; color: var(--ink-2); font-size: 0.9rem; line-height: 1.55; flex: 1; }
+    .badge-num { width: 34px; height: 34px; border-radius: 10px; background: #EAF4F4; color: var(--forest); font-weight: 700; font-size: 12px; display: inline-flex; align-items: center; justify-content: center; }
 
-    .plan { background:#FFF; border:1px solid var(--line); border-radius:16px; padding:26px 24px; display:flex; flex-direction:column; }
-    .plan.featured { border:2px solid var(--ink); box-shadow:0 16px 40px rgba(0,0,0,0.08); }
-    .plan-badge { display:inline-block; align-self:flex-start; font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; background:var(--ink); color:#FFF; margin-bottom:10px; }
-    .plan ul { list-style:none; padding:0; margin:16px 0 22px; flex:1; }
-    .plan li { font-size:0.89rem; color:var(--ink-2); padding:6px 0; border-bottom:1px solid #F4F4F5; }
+    /* Switch bar */
+    .switch-bar { display: inline-flex; flex-wrap: wrap; justify-content: center; background: #EFECE5; border: 1px solid var(--line); padding: 4px; border-radius: 11px; gap: 4px; margin-bottom: 22px; }
+    .sw-btn { border: none; background: transparent; padding: 8px 16px; border-radius: 8px; font-weight: 600; font-size: 0.86rem; cursor: pointer; color: var(--ink-2); transition: all 0.15s ease; }
+    .sw-btn.active { background: var(--forest); color: #FFF; }
 
-    .faq-search { width:100%; max-width:480px; margin:0 auto 22px; display:block; padding:11px 14px; border:1px solid #D4D4D8; border-radius:10px; font-size:0.94rem; }
-    details.faq { background:#FFF; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; }
-    details.faq summary { cursor:pointer; font-weight:600; font-size:0.96rem; list-style:none; }
-    details.faq p { margin:10px 0 2px; color:var(--ink-2); font-size:0.9rem; line-height:1.6; }
+    /* Planes */
+    .plans-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .plan { background: #FFF; border: 1px solid var(--line); border-radius: 18px; padding: 24px 20px; display: flex; flex-direction: column; }
+    .plan.featured { border: 2px solid var(--forest); box-shadow: 0 18px 40px rgba(15,61,62,0.10); transform: translateY(-4px); }
+    .plan-tag { align-self: flex-start; font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--gold); color: #1B150B; margin-bottom: 8px; }
+    .plan-price { font-size: 1.95rem; font-weight: 800; color: var(--forest); letter-spacing: -0.03em; margin: 10px 0 2px; }
+    .plan ul { list-style: none; padding: 0; margin: 14px 0 20px; flex: 1; }
+    .plan li { font-size: 0.85rem; color: var(--ink-2); padding: 6px 0; border-bottom: 1px solid #F4F2ED; }
 
-    .wa-float { position:fixed; right:18px; bottom:18px; z-index:110; background:#09090B; color:#FFF; text-decoration:none; padding:12px 18px; border-radius:999px; font-weight:600; font-size:0.88rem; box-shadow:0 10px 26px rgba(0,0,0,0.25); display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,255,255,0.16); }
-    .wa-float:hover { background:#0D9488; border-color:#0D9488; }
+    /* Builder A la Medida */
+    .builder { background: #FFF; border: 2px solid var(--gold); border-radius: 20px; padding: 28px; margin-top: 28px; box-shadow: 0 14px 36px rgba(197,157,95,0.10); }
+    .builder-grid { display: grid; grid-template-columns: 1.4fr 0.6fr; gap: 24px; align-items: start; }
+    .addon-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .addon-item { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px; cursor: pointer; transition: border-color 0.15s ease; }
+    .addon-item:hover { border-color: var(--teal); }
+    .addon-item input { margin-top: 3px; accent-color: var(--forest); transform: scale(1.15); }
+    .builder-summary { background: var(--forest); color: #FFF; border-radius: 16px; padding: 22px; }
+    .builder-total { font-size: 2.2rem; font-weight: 800; margin: 6px 0; }
 
-    .reveal { opacity:0; transform:translateY(16px); transition:opacity 0.5s ease, transform 0.5s ease; }
-    .reveal.in { opacity:1; transform:translateY(0); }
+    /* Simulador */
+    .sim-box { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-top: 24px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
+    .sim-pill { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 14px; text-align: center; }
+    .sim-pill strong { display: block; font-size: 1.35rem; color: var(--forest); }
+    input[type=range] { width: 100%; accent-color: var(--forest); }
 
-    footer { background:#09090B; color:#A1A1AA; padding:42px 0 32px; font-size:0.86rem; }
-    .foot-grid { display:grid; grid-template-columns:1.6fr 1fr 1fr; gap:28px; margin-bottom:24px; }
-    footer a { color:#D4D4D8; text-decoration:none; display:block; margin-bottom:7px; }
-    footer a:hover { color:#FFF; }
-    .foot-bottom { border-top:1px solid #27272A; padding-top:18px; font-size:12px; color:#71717A; text-align:center; }
+    /* FAQ */
+    .faq-search { width: 100%; max-width: 480px; margin: 0 auto 22px; display: block; padding: 11px 14px; border: 1px solid #CFCBC2; border-radius: 10px; font-size: 0.94rem; }
+    details.faq { background: #FFF; border: 1px solid var(--line); border-radius: 12px; padding: 15px 18px; margin-bottom: 10px; }
+    details.faq summary { cursor: pointer; font-weight: 600; color: var(--forest); list-style: none; }
+    details.faq p { margin: 10px 0 2px; color: var(--ink-2); font-size: 0.9rem; line-height: 1.6; }
 
-    @media (max-width:860px) {
-      .hero-grid,.grid-4,.grid-3,.grid-2,.foot-grid { grid-template-columns:1fr; }
-      .stats { grid-template-columns:repeat(2,1fr); }
-      .nav-links { display:none; }
-      .hero { padding:44px 0 52px; }
-      section { padding:48px 0; }
+    /* WhatsApp flotante */
+    .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 110; background: var(--forest); color: #FFF; text-decoration: none; padding: 12px 18px; border-radius: 999px; font-weight: 600; font-size: 0.88rem; box-shadow: 0 12px 28px rgba(15,61,62,0.35); border: 1px solid rgba(255,255,255,0.2); }
+    .wa-float:hover { background: var(--teal); }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    footer { background: var(--forest); color: #C2D8D8; padding: 44px 0 32px; font-size: 0.86rem; }
+    .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    footer a { color: #E4F2F2; text-decoration: none; display: block; margin-bottom: 7px; }
+    .foot-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 18px; font-size: 12px; color: #9BB8B8; text-align: center; }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-4, .grid-3, .grid-2, .plans-grid, .builder-grid, .addon-list, .sim-grid, .foot-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+      .plan.featured { transform: none; }
+      .hero { padding: 44px 0 56px; }
+      section { padding: 48px 0; }
     }
   </style>
 </head>
@@ -134,17 +183,18 @@
 
   <header class="nav">
     <div class="container nav-inner">
-      <a class="brand" href="#inicio">✚ Geriatría OS</a>
+      <a class="brand" href="#inicio"><span class="brand-mark">✚</span> Geriatría OS</a>
       <nav class="nav-links">
-        <a href="#ecosistema">Ecosistema</a>
-        <a href="#funciones">Funciones</a>
+        <a href="#ecosistema">4 Apps</a>
+        <a href="#roles">Por rol</a>
+        <a href="#modulos">Módulos</a>
         <a href="#planes">Planes</a>
-        <a href="#nosotros">Nosotros</a>
+        <a href="#armar">Arma tu plan</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div style="display:flex;gap:8px;">
         <a class="btn" href="https://geriatriaos.streamlit.app" target="_blank" rel="noopener">Ingresar</a>
-        <a class="btn btn-primary" href="#planes">Solicitar demo</a>
+        <a class="btn btn-primary" href="#planes">Ver planes</a>
       </div>
     </div>
   </header>
@@ -153,243 +203,212 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="pill"><span class="dot-ok"></span> Ecosistema cloud para hogares geriátricos · Colombia</span>
-          <h1>Cuidado clínico con orden, familias tranquilas en tiempo real.</h1>
+          <span class="pill">● Ecosistema integral para hogares geriátricos en Colombia</span>
+          <h1>Cuidado clínico impecable, operación en orden y familias tranquilas.</h1>
           <p class="lead">
-            Administra tu hogar geriátrico desde un solo lugar: Kardex con horarios y cálculo automático de stock, evidencias diarias con fotos y videos para las familias, VitalMarket de insumos y directorio oficial.
+            Desde enfermería, evolución médica, nutrición y aseo hasta contratos, cartera, marketplace de insumos y un portal de fotos y videos para las familias. Todo en 4 plataformas conectadas.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" style="background:#FFF;color:#09090B;border-color:#FFF;" href="#ecosistema">Explorar las 4 apps</a>
-            <a class="btn btn-dark-ghost" href="https://wa.me/573113775432?text=Hola,%20quiero%20una%20demo%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Agendar demo por WhatsApp</a>
+            <a class="btn btn-gold" href="#armar">Armar mi plan A la Medida</a>
+            <a class="btn" style="background:rgba(255,255,255,0.1);color:#FFF;border-color:rgba(255,255,255,0.25);" href="https://wa.me/573113775432?text=Hola,%20quiero%20una%20demo%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Agendar demo</a>
           </div>
         </div>
-        <div class="mockup" aria-label="Vista previa de Kardex y Vínculo Familiar">
-          <div class="mockup-top">
-            <span>✚ Geriatría OS · Enfermería & Familias</span>
-            <span class="mono">EN VIVO</span>
-          </div>
-          <div class="mockup-body">
-            <div class="mock-item">
-              <span class="mock-tag">KARDEX AUTO</span><span class="mono" style="font-size:11px;color:#A1A1AA;">Cada 8 h</span>
-              <div style="font-weight:600;margin-top:4px;font-size:13px;">Horarios calculados automáticamente</div>
-              <p>08:00 a. m. · 04:00 p. m. · 12:00 a. m. + aviso de duración de stock.</p>
-            </div>
-            <div class="mock-item">
-              <span class="mock-tag" style="background:#E4E4E7;color:#09090B;">VÍNCULO FAMILIAR</span>
-              <div style="font-weight:600;margin-top:4px;font-size:13px;">Evidencia publicada (Foto + Video corto)</div>
-              <p>Modo grupal (todos), selección múltiple o residente individual con purga nocturna en Drive.</p>
-            </div>
-            <div class="mock-item">
-              <span class="mock-tag">GUÍA V3</span>
-              <div style="font-weight:600;margin-top:4px;font-size:13px;">Tutorial interactivo paso a paso</div>
-              <p>Recorrido integrado por las 36 vistas para capacitar personal nuevo en minutos.</p>
-            </div>
-          </div>
+        <div class="hero-card">
+          <div class="hc-item"><span class="hc-tag">4 APPS CONECTADAS</span><p>Geriatría OS (B2B) · Vínculo Familiar · VitalMarket · Directorio Oficial de Hogares.</p></div>
+          <div class="hc-item"><span class="hc-tag">36 VISTAS CON GUÍA V3</span><p>Tutorial interactivo paso a paso con misiones para capacitar a tu equipo desde el día uno.</p></div>
+          <div class="hc-item" style="margin-bottom:0;"><span class="hc-tag">DESDE $69.900 / MES</span><p>Planes Micro, Esencial, Profesional, Institucional y constructor modular A la Medida.</p></div>
         </div>
       </div>
     </section>
 
     <div class="container">
       <div class="stats">
-        <div class="stat"><strong>4 Apps</strong><span>Conectadas en un ecosistema</span></div>
-        <div class="stat"><strong>36 Vistas</strong><span>Con tutorial interactivo integrado</span></div>
-        <div class="stat"><strong>Foto + Video</strong><span>Evidencia diaria para familias</span></div>
-        <div class="stat"><strong>Multi-Owner</strong><span>Control aislado por cada hogar</span></div>
+        <div class="stat"><strong>4 Apps</strong><span>En un solo ecosistema</span></div>
+        <div class="stat"><strong>11 Módulos</strong><span>Clínicos y operativos reales</span></div>
+        <div class="stat"><strong>36 Vistas</strong><span>Con tutorial guiado</span></div>
+        <div class="stat"><strong>2 Meses</strong><span>Gratis pagando anual</span></div>
       </div>
     </div>
 
     <section id="ecosistema">
       <div class="container reveal">
         <div class="sec-head">
-          <div class="sec-kicker">Ecosistema conectado</div>
-          <h2 class="sec-title">4 plataformas trabajando en equipo para tu hogar</h2>
-          <p class="sec-sub">Cada perfil entra exactamente a lo que necesita, sin confusiones ni ruido.</p>
+          <div class="kicker">Ecosistema conectado</div>
+          <h2 class="sec-title">Una plataforma dedicada para cada público</h2>
+          <p class="sec-sub">El equipo del hogar, las familias, los proveedores y quienes buscan residencia tienen su propio acceso.</p>
         </div>
         <div class="grid-4">
-          <div class="card">
-            <div class="mono" style="color:var(--accent);">APP 01 · B2B</div>
-            <h3>Geriatría OS</h3>
-            <p>Panel clínico y administrativo: residentes, Kardex de enfermería, inventario, turnos y administración multi-sede.</p>
-            <a class="btn btn-primary" style="margin-top:16px;" href="https://geriatriaos.streamlit.app" target="_blank" rel="noopener">Ingresar</a>
-          </div>
-          <div class="card">
-            <div class="mono" style="color:var(--accent);">APP 02 · FAMILIAS</div>
-            <h3>Vínculo Familiar</h3>
-            <p>Portal donde las familias reciben fotos y videos cortos diarios de sus seres queridos con tranquilidad y transparencia.</p>
-            <a class="btn" style="margin-top:16px;" href="https://geriatriaos-familias.streamlit.app" target="_blank" rel="noopener">Abrir portal</a>
-          </div>
-          <div class="card">
-            <div class="mono" style="color:var(--accent);">APP 03 · INSUMOS</div>
-            <h3>VitalMarket</h3>
-            <p>Vitrina especializada para insumos, pañales, suplementos y productos esenciales para el cuidado del adulto mayor.</p>
-            <a class="btn" style="margin-top:16px;" href="https://geriatriaos-market.streamlit.app" target="_blank" rel="noopener">Ver tienda</a>
-          </div>
-          <div class="card">
-            <div class="mono" style="color:var(--accent);">APP 04 · PÚBLICO</div>
-            <h3>Directorio Oficial</h3>
-            <p>Vitrina pública para que familias encuentren hogares geriátricos verificados que operan con tecnología y transparencia.</p>
-            <a class="btn" style="margin-top:16px;" href="https://geriatriaos-directorio.streamlit.app" target="_blank" rel="noopener">Explorar</a>
-          </div>
+          <div class="card"><div class="badge-num">01</div><h3>Geriatría OS (B2B)</h3><p>Panel clínico y administrativo completo: residentes, enfermería, médico, nutrición, aseo, contratos y finanzas.</p><a class="btn btn-primary" style="margin-top:16px;" href="https://geriatriaos.streamlit.app" target="_blank" rel="noopener">Ingresar</a></div>
+          <div class="card"><div class="badge-num">02</div><h3>Vínculo Familiar</h3><p>Portal para familias con fotos y videos cortos diarios en 3 modos (grupal, múltiple o individual) y estado de cartera.</p><a class="btn" style="margin-top:16px;" href="https://geriatriaos-familias.streamlit.app" target="_blank" rel="noopener">Abrir portal</a></div>
+          <div class="card"><div class="badge-num">03</div><h3>VitalMarket</h3><p>Marketplace multi-país para insumos, pañales, suplementos y productos esenciales del cuidado geriátrico.</p><a class="btn" style="margin-top:16px;" href="https://geriatriaos-market.streamlit.app" target="_blank" rel="noopener">Ver tienda</a></div>
+          <div class="card"><div class="badge-num">04</div><h3>Directorio Oficial</h3><p>Vitrina pública con filtros por tarifa mensual y cupos disponibles para que nuevas familias encuentren tu hogar.</p><a class="btn" style="margin-top:16px;" href="https://geriatriaos-directorio.streamlit.app" target="_blank" rel="noopener">Explorar</a></div>
         </div>
       </div>
     </section>
 
-    <section class="soft" id="rutina">
+    <section class="white-sec" id="roles">
       <div class="container reveal">
         <div class="sec-head">
-          <div class="sec-kicker">Impacto real</div>
-          <h2 class="sec-title">Del papel y los chats sueltos al control clínico total</h2>
+          <div class="kicker">Explora por rol</div>
+          <h2 class="sec-title">Cada persona ve exactamente lo que necesita</h2>
           <div style="margin-top:16px;">
             <div class="switch-bar">
-              <button class="sw-btn active" onclick="setRutina('antes', this)">Sin Geriatría OS</button>
-              <button class="sw-btn" onclick="setRutina('despues', this)">Con Geriatría OS</button>
+              <button class="sw-btn active" onclick="setRol('enfermeria', this)">Enfermería</button>
+              <button class="sw-btn" onclick="setRol('medico', this)">Médico</button>
+              <button class="sw-btn" onclick="setRol('familias', this)">Familias</button>
+              <button class="sw-btn" onclick="setRol('cocina', this)">Cocina y Aseo</button>
+              <button class="sw-btn" onclick="setRol('admin', this)">Administración</button>
             </div>
           </div>
         </div>
-        <div class="grid-3" id="rutinaCards"></div>
+        <div id="rolContent" style="max-width:740px;margin:0 auto;"></div>
       </div>
     </section>
 
-    <section id="preview-apps">
+    <section id="modulos">
       <div class="container reveal">
         <div class="sec-head">
-          <div class="sec-kicker">Vista interactiva del sistema</div>
-          <h2 class="sec-title">Explora cómo funciona por dentro antes de pedir tu demo</h2>
+          <div class="kicker">Todo incluido en el ecosistema</div>
+          <h2 class="sec-title">Conoce todos los módulos reales de Geriatría OS</h2>
+          <p class="sec-sub">Nada de funciones de relleno: herramientas pensadas para operar un hogar real día tras día.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><div class="badge-num">01</div><h3>Enfermería y Kardex</h3><p>Horarios calculados según frecuencia (cada 2 h a 24 h, dosis única o PRN), alertas de medianoche y estimación de duración del stock.</p></div>
+          <div class="card"><div class="badge-num">02</div><h3>Evolución Clínica / Médico</h3><p>Seguimiento médico dedicado para registrar valoraciones, cambios terapéuticos e historial clínico ordenado por residente.</p></div>
+          <div class="card"><div class="badge-num">03</div><h3>Nutrición y Cocina</h3><p>Control de dietas, menús, restricciones y coordinación entre cocina y enfermería para una alimentación segura.</p></div>
+          <div class="card"><div class="badge-num">04</div><h3>Aseo, Mantenimiento y Portería</h3><p>Seguimiento operativo de limpieza, novedades de infraestructura y control de ingresos en portería.</p></div>
+          <div class="card"><div class="badge-num">05</div><h3>Bóveda Digital y Contratos</h3><p>Almacenamiento organizado de documentos, acuerdos de ingreso y control de mensualidades por residente.</p></div>
+          <div class="card"><div class="badge-num">06</div><h3>Vínculo Familiar (Foto + Video)</h3><p>Publicación grupal, múltiple o individual de fotos y videos cortos (hasta 40 MB) en Google Drive con purga nocturna.</p></div>
+          <div class="card"><div class="badge-num">07</div><h3>Paquetes de Actividades</h3><p>Crea y vende paquetes adicionales de bienestar y terapias con registro de precio, frecuencia y descuentos.</p></div>
+          <div class="card"><div class="badge-num">08</div><h3>Chatbot y Protocolos Base</h3><p>Asistencia integrada, guías de procedimientos y registro de novedades para responder rápido ante cualquier situación.</p></div>
+          <div class="card"><div class="badge-num">09</div><h3>Tutorial Interactivo v3</h3><p>Recorrido guiado por las 36 vistas con misiones prácticas y barra compacta de ayuda para capacitar personal nuevo.</p></div>
+          <div class="card"><div class="badge-num">10</div><h3>VitalMarket Multi-país</h3><p>Vitrina de productos y servicios con gestión de stock, cálculo de envíos y panel administrativo para vendedores.</p></div>
+          <div class="card"><div class="badge-num">11</div><h3>Directorio Oficial de Hogares</h3><p>Publica tus cupos y tarifa mensual desde COP para atraer nuevas familias que buscan hogar verificado.</p></div>
+          <div class="card"><div class="badge-num">12</div><h3>Multi-Owner y Seguridad</h3><p>Cuentas administrativas adicionales con claves temporales seguras, cambio obligatorio al ingresar y aislamiento por hogar.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="white-sec" id="planes">
+      <div class="container reveal">
+        <div class="sec-head">
+          <div class="kicker">Precios oficiales en COP</div>
+          <h2 class="sec-title">Planes claros para cada tamaño de hogar</h2>
+          <p class="sec-sub">Todos los planes anuales incluyen <strong>2 meses gratis</strong> frente al pago mensual.</p>
           <div style="margin-top:16px;">
             <div class="switch-bar">
-              <button class="sw-btn active" onclick="setVistaApp('kardex', this)">Kardex Auto</button>
-              <button class="sw-btn" onclick="setVistaApp('familia', this)">Vínculo Familiar</button>
-              <button class="sw-btn" onclick="setVistaApp('guia', this)">Tutorial v3</button>
+              <button class="sw-btn active" id="btnMes" onclick="setBilling(false)">Mensual</button>
+              <button class="sw-btn" id="btnAno" onclick="setBilling(true)">Anual (2 meses gratis)</button>
             </div>
           </div>
         </div>
-        <div style="max-width:680px;margin:0 auto;" id="vistaAppBox"></div>
-      </div>
-    </section>
 
-    <section id="funciones">
-      <div class="container reveal">
-        <div class="sec-head">
-          <div class="sec-kicker">Capacidades clave</div>
-          <h2 class="sec-title">Hecho para el ritmo real de un hogar geriátrico</h2>
-        </div>
-        <div class="grid-3">
-          <div class="card"><span class="ico-box mono">01</span><h3>Kardex automático inteligente</h3><p>Calcula horarios diarios desde la primera dosis (cada 2 h a 24 h, dosis única o PRN), advierte cruces de medianoche y estima duración de stock.</p></div>
-          <div class="card"><span class="ico-box mono">02</span><h3>Evidencias en 3 modalidades</h3><p>Publica fotos y videos cortos (mp4/mov/webm) para todo el grupo, residentes seleccionados o un solo residente, directo en Google Drive.</p></div>
-          <div class="card"><span class="ico-box mono">03</span><h3>Purga nocturna automática</h3><p>Mantiene el almacenamiento liviano y ordenado limpiando automáticamente los archivos temporales de video al cierre de la jornada.</p></div>
-          <div class="card"><span class="ico-box mono">04</span><h3>Tutorial interactivo integrado</h3><p>Guía visual interactiva por las 36 vistas de la plataforma para que auxiliares, enfermeros y administradores aprendan sin cursos largos.</p></div>
-          <div class="card"><span class="ico-box mono">05</span><h3>Multi-Owner y seguridad real</h3><p>Cuentas administrativas adicionales con contraseñas temporales fuertes, cambio obligatorio en el primer ingreso y aislamiento total por hogar.</p></div>
-          <div class="card"><span class="ico-box mono">06</span><h3>Escalable sin caídas</h3><p>Arquitectura optimizada en lotes con reintentos inteligentes contra límites de cuota para acompañar el crecimiento de tu operación.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="soft" id="planes">
-      <div class="container reveal">
-        <div class="sec-head">
-          <div class="sec-kicker">Modelos de plan</div>
-          <h2 class="sec-title">Soluciones a la medida de cada hogar</h2>
-          <p class="sec-sub">Cotizamos según el número de residentes, sedes y equipo de tu institución.</p>
-        </div>
-        <div class="grid-3">
+        <div class="plans-grid">
           <div class="plan">
-            <h3 style="margin:0;">Básico</h3>
-            <div style="font-size:13px;color:var(--muted);">Hogares pequeños y centros día</div>
+            <h3 style="margin:0;">Micro</h3>
+            <div style="font-size:12.5px;color:var(--muted);">Hogares pequeños</div>
+            <div class="plan-price" data-m="69900" data-a="699000">$69.900</div>
+            <div class="period-lbl" style="font-size:12px;color:var(--muted);">COP / mes</div>
             <ul>
-              <li>✓ Gestión clínica y residentes</li>
-              <li>✓ Kardex con horarios automáticos</li>
-              <li>✓ Tutorial interactivo integrado</li>
-              <li>✓ Acceso seguro aislado por hogar</li>
+              <li>✓ Hasta 2 usuarios</li>
+              <li>✓ Hasta 6 residentes</li>
+              <li>✓ Enfermería y Kardex</li>
+              <li>✓ Tutorial interactivo v3</li>
             </ul>
-            <a class="btn" href="https://wa.me/573113775432?text=Hola,%20quiero%20cotizar%20el%20Plan%20B%C3%A1sico%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Solicitar información</a>
+            <a class="btn" href="https://wa.me/573113775432?text=Hola,%20quiero%20el%20Plan%20Micro%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Elegir Micro</a>
+          </div>
+          <div class="plan">
+            <h3 style="margin:0;">Esencial</h3>
+            <div style="font-size:12.5px;color:var(--muted);">En consolidación</div>
+            <div class="plan-price" data-m="119900" data-a="1199000">$119.900</div>
+            <div class="period-lbl" style="font-size:12px;color:var(--muted);">COP / mes</div>
+            <ul>
+              <li>✓ Hasta 5 usuarios</li>
+              <li>✓ Hasta 15 residentes</li>
+              <li>✓ Operación clínica base</li>
+              <li>✓ Tutorial y soporte</li>
+            </ul>
+            <a class="btn" href="https://wa.me/573113775432?text=Hola,%20quiero%20el%20Plan%20Esencial%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Elegir Esencial</a>
           </div>
           <div class="plan featured">
-            <span class="plan-badge">Más solicitado</span>
+            <span class="plan-tag">Más elegido</span>
             <h3 style="margin:0;">Profesional</h3>
-            <div style="font-size:13px;color:var(--muted);">Hogares en crecimiento</div>
+            <div style="font-size:12.5px;color:var(--muted);">Hogares en crecimiento</div>
+            <div class="plan-price" data-m="179900" data-a="1799000">$179.900</div>
+            <div class="period-lbl" style="font-size:12px;color:var(--muted);">COP / mes</div>
             <ul>
-              <li>✓ Todo lo del Plan Básico</li>
-              <li>✓ Portal Vínculo Familiar completo</li>
-              <li>✓ Evidencias foto + video en 3 modos</li>
-              <li>✓ Presencia en Directorio Oficial</li>
+              <li>✓ Hasta 12 usuarios</li>
+              <li>✓ Hasta 40 residentes</li>
+              <li>✓ Vínculo Familiar & Cartera</li>
+              <li>✓ Directorio Oficial</li>
             </ul>
-            <a class="btn btn-primary" href="https://wa.me/573113775432?text=Hola,%20quiero%20cotizar%20el%20Plan%20Profesional%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Agendar demo</a>
+            <a class="btn btn-primary" href="https://wa.me/573113775432?text=Hola,%20quiero%20el%20Plan%20Profesional%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Elegir Profesional</a>
           </div>
           <div class="plan">
             <h3 style="margin:0;">Institucional</h3>
-            <div style="font-size:13px;color:var(--muted);">Redes de hogares y alto volumen</div>
+            <div style="font-size:12.5px;color:var(--muted);">Redes y alto volumen</div>
+            <div class="plan-price" data-m="259900" data-a="2599000">$259.900</div>
+            <div class="period-lbl" style="font-size:12px;color:var(--muted);">COP / mes</div>
             <ul>
-              <li>✓ Cupo ampliado / multi-sede</li>
-              <li>✓ Cuentas adicionales Owner/Admin</li>
-              <li>✓ Integración VitalMarket</li>
-              <li>✓ Acompañamiento prioritario 1 a 1</li>
+              <li>✓ Usuarios ilimitados</li>
+              <li>✓ Residentes ilimitados</li>
+              <li>✓ Multi-Owner & todos los módulos</li>
+              <li>✓ Soporte prioritario 1 a 1</li>
             </ul>
-            <a class="btn" href="https://wa.me/573113775432?text=Hola,%20quiero%20cotizar%20el%20Plan%20Institucional%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Hablar con un asesor</a>
+            <a class="btn" href="https://wa.me/573113775432?text=Hola,%20quiero%20el%20Plan%20Institucional%20de%20Geriatr%C3%ADa%20OS" target="_blank" rel="noopener">Elegir Institucional</a>
           </div>
         </div>
-        <div class="table-wrap" style="overflow-x:auto;margin-top:26px;border:1px solid #E4E4E7;border-radius:12px;background:#FFF;">
-          <table style="width:100%;border-collapse:collapse;font-size:0.88rem;min-width:560px;">
-            <thead>
-              <tr style="background:#F4F4F5;"><th style="padding:11px 14px;text-align:left;">Módulo</th><th style="padding:11px 14px;text-align:left;">Básico</th><th style="padding:11px 14px;text-align:left;">Profesional</th><th style="padding:11px 14px;text-align:left;">Institucional</th></tr>
-            </thead>
-            <tbody>
-              <tr><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Residentes y gestión clínica</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Ampliado / Multi-sede</td></tr>
-              <tr><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Kardex horarios y stock automático</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td></tr>
-              <tr><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Portal Vínculo Familiar (Foto + Video)</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">—</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td></tr>
-              <tr><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Directorio Oficial de Hogares</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">—</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Destacado</td></tr>
-              <tr><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">Cuentas adicionales Owner/Admin</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">—</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">—</td><td style="padding:10px 14px;border-bottom:1px solid #F4F4F5;">✓</td></tr>
-              <tr><td style="padding:10px 14px;">Integración VitalMarket y soporte</td><td style="padding:10px 14px;">Estándar</td><td style="padding:10px 14px;">WhatsApp</td><td style="padding:10px 14px;">Prioritario 1 a 1</td></tr>
-            </tbody>
-          </table>
+
+        <!-- Constructor REAL "A la Medida" con los 6 modulos de nucleo.py -->
+        <div class="builder" id="armar">
+          <div class="kicker">Plan A la Medida · Base $99.900 / mes (6 usuarios y 20 residentes)</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--forest);margin:6px 0 16px;">Arma tu propio plan marcando solo lo que usas</h3>
+          <div class="builder-grid">
+            <div class="addon-list">
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Rol Médico / Evolución Clínica" data-price="45000" onchange="calcCustom()" /><div><strong>Rol Médico / Evolución Clínica</strong><div style="font-size:12px;color:var(--muted);">+$45.000 / mes</div></div></label>
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Portal de Familias & Cartera" data-price="55000" onchange="calcCustom()" /><div><strong>Portal de Familias & Cartera</strong><div style="font-size:12px;color:var(--muted);">+$55.000 / mes</div></div></label>
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Nutrición & Cocina" data-price="35000" onchange="calcCustom()" /><div><strong>Nutrición & Cocina</strong><div style="font-size:12px;color:var(--muted);">+$35.000 / mes</div></div></label>
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Aseo, Mantenimiento & Portería" data-price="30000" onchange="calcCustom()" /><div><strong>Aseo, Mantenimiento & Portería</strong><div style="font-size:12px;color:var(--muted);">+$30.000 / mes</div></div></label>
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Bóveda Digital & Contratos" data-price="40000" onchange="calcCustom()" /><div><strong>Bóveda Digital & Contratos</strong><div style="font-size:12px;color:var(--muted);">+$40.000 / mes</div></div></label>
+              <label class="addon-item"><input type="checkbox" class="addon" data-name="Expansión (+5 usuarios y +10 residentes)" data-price="35000" onchange="calcCustom()" /><div><strong>Expansión (+5 usr / +10 res)</strong><div style="font-size:12px;color:var(--muted);">+$35.000 / mes</div></div></label>
+            </div>
+            <div class="builder-summary">
+              <div style="font-size:12px;color:#CBE0E0;">Total estimado de tu plan</div>
+              <div class="builder-total" id="customTotal">$99.900</div>
+              <div style="font-size:12.5px;color:#DCEAEA;margin-bottom:12px;" id="customMeta">Base: 6 usuarios · 20 residentes</div>
+              <div style="font-size:12px;color:#CBE0E0;margin-bottom:16px;" id="customList">Sin módulos adicionales aún.</div>
+              <a id="customWa" class="btn btn-gold" style="width:100%;" href="#" target="_blank" rel="noopener">Cotizar mi plan por WhatsApp →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulador de ahorro -->
+        <div class="sim-box">
+          <h3 style="margin:0 0 10px;color:var(--forest);">Simulador rápido según el tamaño de tu hogar</h3>
+          <label for="simRes" style="font-size:13px;font-weight:600;">Número de residentes: <span id="simResVal">20</span></label>
+          <input id="simRes" type="range" min="4" max="100" value="20" step="2" oninput="updateSim()" />
+          <div class="sim-grid">
+            <div class="sim-pill"><strong id="simPlan">Profesional</strong><span>Plan sugerido</span></div>
+            <div class="sim-pill"><strong id="simCost">$8.995</strong><span>Costo por residente / mes</span></div>
+            <div class="sim-pill"><strong id="simHours">40 h</strong><span>Tiempo operativo ahorrado / mes</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="nosotros">
+    <section id="faq">
       <div class="container reveal">
         <div class="sec-head">
-          <div class="sec-kicker">Sobre nosotros</div>
-          <h2 class="sec-title">Tecnología con sentido humano para el cuidado del adulto mayor</h2>
+          <div class="kicker">Preguntas frecuentes</div>
+          <h2 class="sec-title">Todo claro antes de empezar</h2>
         </div>
-        <div class="grid-2">
-          <div class="card">
-            <div class="mono">NUESTRO PROPÓSITO</div>
-            <h3>Más tiempo para cuidar, menos tiempo en papeleo</h3>
-            <p>Geriatría OS nace en Colombia para apoyar a hogares geriátricos con herramientas claras, rápidas y fáciles de usar incluso para personal sin experiencia técnica avanzada.</p>
-          </div>
-          <div class="card">
-            <div class="mono">SEGURIDAD Y CONFIANZA</div>
-            <h3>Datos aislados y acompañamiento directo</h3>
-            <p>Cada hogar cuenta con su propio espacio independiente, contraseñas protegidas, control de roles y soporte cercano vía WhatsApp oficial en el <strong>311 377 5432</strong>.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="soft" id="faq">
-      <div class="container reveal">
-        <div class="sec-head">
-          <div class="sec-kicker">Preguntas frecuentes</div>
-          <h2 class="sec-title">Resolvemos tus dudas antes de empezar</h2>
-        </div>
-        <input class="faq-search" id="faqSearch" placeholder="Buscar (ej: Kardex, familias, videos, tutorial)..." oninput="filterFaq()" />
+        <input class="faq-search" id="faqSearch" placeholder="Buscar (ej: A la Medida, familias, Kardex, videos, anual)..." oninput="filterFaq()" />
         <div id="faqList" style="max-width:780px;margin:0 auto;">
-          <details class="faq" open>
-            <summary>¿Es difícil capacitar a las auxiliares y enfermeras?</summary>
-            <p>No. La plataforma incluye un tutorial interactivo guiado paso a paso por sus 36 vistas con misiones prácticas, pensado para que cualquier miembro del equipo domine su módulo en minutos.</p>
-          </details>
-          <details class="faq">
-            <summary>¿Cómo funciona el envío de fotos y videos a las familias?</summary>
-            <p>Desde el panel del hogar puedes publicar en 3 modos: grupal (todos los residentes), selección múltiple o individual. Soporta fotos y videos cortos (mp4, mov o webm) guardados en Google Drive con purga nocturna automática.</p>
-          </details>
-          <details class="faq">
-            <summary>¿Cómo calcula el Kardex los horarios de medicamentos?</summary>
-            <p>Solo ingresas la hora de la primera dosis y la frecuencia (cada 2 h hasta cada 24 h, dosis única o PRN). El sistema arma automáticamente las tarjetas diarias, advierte si cruza medianoche y calcula la duración estimada del stock.</p>
-          </details>
-          <details class="faq">
-            <summary>¿Un hogar puede ver información de otro hogar?</summary>
-            <p>No. La arquitectura multi-hogar mantiene los datos, usuarios y archivos de cada institución completamente aislados.</p>
-          </details>
+          <details class="faq" open><summary>¿Cómo funciona el plan A la Medida?</summary><p>Partes de una base de $99.900/mes (6 usuarios y 20 residentes) y activas únicamente los módulos que tu hogar necesita: Médico, Portal de Familias & Cartera, Nutrición & Cocina, Aseo/Portería, Bóveda Digital & Contratos o Expansión (+5 usuarios y +10 residentes).</p></details>
+          <details class="faq"><summary>¿Cuánto me ahorro con el pago anual?</summary><p>En todos los planes oficiales (Micro, Esencial, Profesional, Institucional y A la Medida), al pagar el año completo obtienes 2 meses gratis.</p></details>
+          <details class="faq"><summary>¿Cómo ven las familias las fotos y videos diarios?</summary><p>Desde Vínculo Familiar, una app dedicada solo para ellas. El personal publica en modo grupal (todos), selección múltiple o individual con purga nocturna automática en Google Drive.</p></details>
+          <details class="faq"><summary>¿Es fácil capacitar al personal nuevo?</summary><p>Sí. Incluye el Tutorial Interactivo v3 con recorridos y misiones prácticas por las 36 vistas para que auxiliares, enfermería y administración trabajen seguros desde el primer día.</p></details>
+          <details class="faq"><summary>¿Puedo aparecer en el Directorio Oficial de Hogares?</summary><p>Sí. Tu hogar puede mostrar su tarifa mensual desde COP y disponibilidad de cupos para que nuevas familias te contacten directamente.</p></details>
         </div>
       </div>
     </section>
@@ -400,23 +419,23 @@
       <div class="foot-grid">
         <div>
           <strong style="color:#FFF;font-size:1.1rem;">✚ Geriatría OS</strong>
-          <p style="line-height:1.6;max-width:340px;">Ecosistema digital integral para hogares geriátricos en Colombia: gestión clínica, Vínculo Familiar, VitalMarket y Directorio Oficial.</p>
+          <p style="line-height:1.6;max-width:340px;">Ecosistema digital integral para hogares geriátricos en Colombia: operación clínica, Vínculo Familiar, VitalMarket y Directorio Oficial.</p>
         </div>
         <div>
-          <strong style="color:#FFF;display:block;margin-bottom:10px;">Aplicaciones</strong>
+          <strong style="color:#FFF;display:block;margin-bottom:10px;">Nuestras 4 apps</strong>
           <a href="https://geriatriaos.streamlit.app" target="_blank" rel="noopener">Geriatría OS (B2B)</a>
           <a href="https://geriatriaos-familias.streamlit.app" target="_blank" rel="noopener">Vínculo Familiar</a>
           <a href="https://geriatriaos-market.streamlit.app" target="_blank" rel="noopener">VitalMarket</a>
           <a href="https://geriatriaos-directorio.streamlit.app" target="_blank" rel="noopener">Directorio Oficial</a>
         </div>
         <div>
-          <strong style="color:#FFF;display:block;margin-bottom:10px;">Contacto</strong>
+          <strong style="color:#FFF;display:block;margin-bottom:10px;">Contacto oficial</strong>
           <a href="https://wa.me/573113775432" target="_blank" rel="noopener">WhatsApp: 311 377 5432</a>
-          <a href="#planes">Planes y modelos</a>
-          <a href="#faq">Preguntas frecuentes</a>
+          <a href="#planes">Planes oficiales</a>
+          <a href="#armar">Arma tu plan</a>
         </div>
       </div>
-      <div class="foot-bottom">© 2026 Geriatría OS · Tecnología para el cuidado del adulto mayor en Colombia.</div>
+      <div class="foot-bottom">© 2026 Geriatría OS · Tecnología con sentido humano para el cuidado del adulto mayor.</div>
     </div>
   </footer>
 
@@ -425,49 +444,79 @@
   </a>
 
   <script>
-    const rutinas = {
-      antes: [
-        ['Turno mañana', 'Kardex en papel', 'Horarios recalculados a mano, riesgo de confusiones en dosis y faltantes de stock sin aviso.'],
-        ['Mediodía', 'WhatsApp saturado', 'Familias pidiendo fotos y reportes uno a uno por chat privado todo el día.'],
-        ['Cambio de turno', 'Curva lenta', 'Personal nuevo tardando días en aprender cómo registrar entregas y novedades.']
-      ],
-      despues: [
-        ['Turno mañana', 'Kardex automático', 'Tarjetas claras por hora, cálculo automático de duración de stock y alerta de medianoche.'],
-        ['Mediodía', 'Vínculo Familiar', 'Una sola publicación en foto o video llega a todos los seleccionados con orden y privacidad.'],
-        ['Cambio de turno', 'Guía interactiva v3', 'Recorrido paso a paso integrado para que cualquier auxiliar trabaje con seguridad desde el día uno.']
-      ]
+    const fmt = n => '$' + Math.round(n).toLocaleString('es-CO');
+    let anual = false;
+
+    const rolesData = {
+      enfermeria: ['Enfermería & Kardex', 'Recibe tarjetas claras por hora, calcula dosis diarias desde la primera toma (cada 2 h a 24 h, dosis única o PRN), advierte cruces de medianoche y controla la duración del stock de cada medicamento.'],
+      medico: ['Médico / Evolución Clínica', 'Registra evoluciones clínicas, cambios de tratamiento y seguimiento por residente con acceso rápido desde cualquier computador o celular.'],
+      familias: ['Vínculo Familiar', 'Los familiares ven fotos y videos cortos diarios de sus seres queridos, novedades importantes y el estado de mensualidades sin saturar el WhatsApp del hogar.'],
+      cocina: ['Nutrición, Cocina, Aseo y Portería', 'Coordina dietas y menús especiales, lleva control diario de limpieza y mantenimiento y registra ingresos en portería con total claridad.'],
+      admin: ['Administración & Multi-Owner', 'Gestiona contratos en bóveda digital, cartera, paquetes de actividades, cuentas Owner adicionales, VitalMarket y visibilidad en el Directorio Oficial.']
     };
-    function setRutina(mode, btn) {
-      document.querySelectorAll('#rutina .sw-btn').forEach(b => b.classList.remove('active'));
+    function setRol(r, btn) {
+      document.querySelectorAll('#roles .sw-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      document.getElementById('rutinaCards').innerHTML = rutinas[mode].map(([h, t, d]) =>
-        `<div class="card"><div class="mono" style="color:var(--muted);">${h}</div><h3>${t}</h3><p>${d}</p></div>`
-      ).join('');
+      const [t, d] = rolesData[r];
+      document.getElementById('rolContent').innerHTML = `<div class="card" style="text-align:center;"><div class="kicker">ROL ACTIVO</div><h3 style="font-size:1.35rem;margin:8px 0;">${t}</h3><p style="font-size:0.96rem;max-width:600px;margin:0 auto;">${d}</p></div>`;
     }
+
+    function setBilling(isA) {
+      anual = isA;
+      document.getElementById('btnMes').classList.toggle('active', !isA);
+      document.getElementById('btnAno').classList.toggle('active', isA);
+      document.querySelectorAll('.plan-price').forEach(el => {
+        el.textContent = fmt(isA ? Number(el.dataset.a) : Number(el.dataset.m));
+      });
+      document.querySelectorAll('.period-lbl').forEach(el => {
+        el.textContent = isA ? 'COP / año (2 meses gratis)' : 'COP / mes';
+      });
+    }
+
+    function calcCustom() {
+      let total = 99900, usr = 6, res = 20;
+      const sel = [];
+      document.querySelectorAll('.addon:checked').forEach(cb => {
+        total += Number(cb.dataset.price);
+        sel.push(cb.dataset.name);
+        if (cb.dataset.name.includes('Expansión')) { usr += 5; res += 10; }
+      });
+      document.getElementById('customTotal').textContent = fmt(total);
+      document.getElementById('customMeta').textContent = `Incluye: ${usr} usuarios · ${res} residentes`;
+      document.getElementById('customList').textContent = sel.length ? sel.join(' · ') : 'Sin módulos adicionales aún.';
+      const msg = encodeURIComponent(`Hola, armé mi plan A la Medida en Geriatría OS: ${sel.length ? sel.join(', ') : 'Solo Base'} (${usr} usr / ${res} res). Total estimado: ${fmt(total)}/mes.`);
+      document.getElementById('customWa').href = `https://wa.me/573113775432?text=${msg}`;
+    }
+
+    function updateSim() {
+      const r = Number(document.getElementById('simRes').value);
+      document.getElementById('simResVal').textContent = r;
+      let plan = 'Institucional', price = 259900;
+      if (r <= 6) { plan = 'Micro'; price = 69900; }
+      else if (r <= 15) { plan = 'Esencial'; price = 119900; }
+      else if (r <= 40) { plan = 'Profesional'; price = 179900; }
+      document.getElementById('simPlan').textContent = plan;
+      document.getElementById('simCost').textContent = fmt(price / r);
+      document.getElementById('simHours').textContent = (r * 2) + ' h';
+    }
+
     function filterFaq() {
       const q = document.getElementById('faqSearch').value.toLowerCase();
       document.querySelectorAll('#faqList details').forEach(d => {
         d.style.display = d.textContent.toLowerCase().includes(q) ? '' : 'none';
       });
     }
+
     window.addEventListener('scroll', () => {
       const h = document.documentElement;
       document.getElementById('progressBar').style.width = ((h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100) + '%';
     });
-    const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.12 });
+    const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-    const vistasApp = {
-      kardex: `<div class="card"><div class="mono" style="color:var(--accent);">KARDEX INTELIGENTE</div><h3>Cálculo automático de dosis y stock</h3><p>Eliges la primera hora y la frecuencia (cada 2 h a 24 h, dosis única o PRN). La app genera las tarjetas exactas del día, te advierte cruces de medianoche y estima cuántos días te dura el medicamento en inventario.</p></div>`,
-      familia: `<div class="card"><div class="mono" style="color:var(--accent);">VÍNCULO FAMILIAR</div><h3>3 modos de publicación: grupal, múltiple o individual</h3><p>Sube fotos y videos cortos (mp4/mov/webm hasta 40 MB) directo a Google Drive. El portal del familiar los muestra ordenados y una purga nocturna mantiene todo liviano y seguro.</p></div>`,
-      guia: `<div class="card"><div class="mono" style="color:var(--accent);">TUTORIAL INTERACTIVO V3</div><h3>Capacitación guiada por las 36 vistas</h3><p>Barra compacta en la parte inferior con recorridos estilo videojuego y misiones prácticas para que auxiliares, enfermería y administradores aprendan solos.</p></div>`
-    };
-    function setVistaApp(mode, btn) {
-      document.querySelectorAll('#preview-apps .sw-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('vistaAppBox').innerHTML = vistasApp[mode];
-    }
-    setVistaApp('kardex', document.querySelector('#preview-apps .sw-btn'));
-    setRutina('antes', document.querySelector('#rutina .sw-btn'));
+
+    setRol('enfermeria', document.querySelector('#roles .sw-btn'));
+    calcCustom();
+    updateSim();
   </script>
 </body>
 </html>
